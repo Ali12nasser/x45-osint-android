@@ -3,8 +3,8 @@
 تطبيق أندرويد أصلي (**Kotlin + Material 3**) مبني من سكربت `𝕏 45` بواسطة **YasserX / HexSec**.
 
 ## تحميل ملف APK مباشرة
-انتقل إلى قسم **Releases** وحمّل ملف **`X45-OSINT-v49.00V.apk`** (الحجم: **5.1 MB**، يدعم Android 7.0 إلى Android 15):
-- رابط التحميل المباشر: https://github.com/Ali12nasser/x45-osint-android/releases/download/v49.00V/X45-OSINT-v49.00V.apk
+انتقل إلى قسم **Releases** أو اضغط الرابط المباشر أدناه لتحميل ملف **`X45-OSINT-v49.00V.apk`** (الحجم: **5.1 MB**، يدعم Android 7.0 إلى Android 15):
+- رابط التحميل المباشر: https://github.com/Ali12nasser/x45-osint-android/raw/main/release/X45-OSINT-v49.00V.apk
 
 ## المميزات
 1. **Social Media Checker** — فحص 15 منصة عامة مع تدوير User-Agent وتأخير ذكي (0.6–1.4 ثانية) ونتائج ثلاثية الحالة (`FOUND` / `UNCERTAIN` / `NOT FOUND` / `ERROR`).
